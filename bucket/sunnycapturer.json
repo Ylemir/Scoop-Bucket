@@ -1,5 +1,5 @@
 {
-    "version": "5.3.0",
+    "version": "5.3.1",
     "description": "简单且漂亮的跨平台截图软件，支持离线 OCR、图片翻译、贴图和钉图等功能",
     "homepage": "http://sunnycapturer.xmuli.tech/",
     "shorcuts": [
@@ -11,8 +11,8 @@
     "license": "unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/XMuli/SunnyCapturer/releases/download/v5.3.0/SunnyCapturer_portable_5.3.0.7z",
-            "hash": "02079ffbe435c57a9bd6051731bcc98db31b82029fded1a3bb5a90ae01219613"
+            "url": "https://github.com/XMuli/SunnyCapturer/releases/download/v5.3.1/SunnyCapturer_portable_5.3.1.7z",
+            "hash": "a63bac2f19ef21db1ebf6bdda903f6b356bb35401122a73dacad87d558a6cdbb"
         }
     },
     "checkver": {
