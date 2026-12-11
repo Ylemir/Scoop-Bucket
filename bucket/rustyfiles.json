@@ -1,0 +1,29 @@
+{
+    "version": "1.2.0",
+    "description": "A fast file manager",
+    "homepage": "https://rustyfiles.com",
+    "license": "MIT",
+    "shortcuts": [
+        [
+            "rustyfiles.exe",
+            "rustyfiles"
+        ]
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.2.0/rustyfiles-win-Portable.zip",
+            "hash": "c9af2b80b9f06765a6ebd59bccfbeb2aa3acd818f5a77a0fdfc1d4118cb228ef"
+        }
+    },
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/gelenmedya/rustyfiles"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v$version/rustyfiles-win-Portable.zip"
+            }
+        }
+    }
+}
