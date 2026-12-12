@@ -1,5 +1,5 @@
 {
-    "version": "3.5.0",
+    "version": "4.0.0",
     "description": "Like IntelliSense, but for shells",
     "homepage": "https://lasantosr.github.io/intelli-shell/",
     "bin": [
@@ -11,8 +11,8 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-pc-windows-msvc.zip",
-            "hash": "62dfb81f7cc12002f7f248f47ef782d0274e1d24425e640d584ec87a8e60ba36"
+            "url": "https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-x86_64-pc-windows-msvc.zip",
+            "hash": "fa47876306d6cacec339fb032188a95f60782406d98e6f12e093b6fc328adfd8"
         }
     },
     "checkver": {
