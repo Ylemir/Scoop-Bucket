@@ -1,5 +1,5 @@
 {
-    "version": "0.54.0",
+    "version": "0.55.0",
     "description": "A native, familiar music streaming client",
     "homepage": "https://sonorahq.org/",
     "license": "GPL-3.0",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sonorahq/sonora/releases/download/v0.54.0/sonora-v0.54.0-x86_64-pc-windows-msvc.exe",
-            "hash": "2586978ba68bd56bbc5df6af304231c719f11ff3d753f747c5c81696246d1a2a"
+            "url": "https://github.com/sonorahq/sonora/releases/download/v0.55.0/sonora-v0.55.0-x86_64-pc-windows-msvc.exe",
+            "hash": "2def794eadf2a27f5d14976943e16191aeb68fb895bf7340b4f3e6082e2d73bb"
         }
     },
     "checkver": {
